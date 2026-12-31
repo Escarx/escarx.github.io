@@ -15,9 +15,12 @@ Prueba Inicio, Juegos, Contacto y los enlaces legales en móvil y escritorio. Ca
 - Los recursos de marca utilizados son escarx.svg y mark.svg. Solo las ilustraciones hero.jpg y dodge.jpg son provisionales. Confirma las ilustraciones, la descripción y el enlace oficial a Google Play antes del lanzamiento.
 - [Política de privacidad](privacy.html) y [Términos de servicio](terms.html) de Dodge Survival. Conserva ambas rutas. Cada página contiene los dos idiomas en bloques data-document. Comprueba ES y EN antes de publicar.
 
-## GitHub Pages después de la aprobación
+## GitHub Pages
 
-1. Sube los archivos revisados a la raíz de la rama de publicación del repositorio.
-2. En Settings → Pages → Build and deployment, elige Deploy from a branch.
-3. Selecciona la rama publicada y la carpeta / (root). Guarda con Save.
-4. Cuando termine el despliegue, abre la URL que muestra Pages y repite las pruebas de navegación e idioma. Mantén las rutas relativas para que funcionen bajo el nombre del repositorio.
+El repositorio [escarx/escarx.github.io](https://github.com/escarx/escarx.github.io) sirve el sitio desde la raíz del dominio. No añadas el nombre del repositorio a las rutas.
+
+- [Inicio](https://escarx.github.io/)
+- [Política de privacidad](https://escarx.github.io/privacy.html)
+- [Términos de servicio](https://escarx.github.io/terms.html)
+
+Para publicar desde la rama principal, selecciona Settings → Pages → Deploy from a branch → main → / (root) y guarda la configuración. Después de cada despliegue, comprueba las tres URL en ambos idiomas. Conserva las rutas relativas de los recursos y los enlaces internos para que funcionen también en la vista previa local.
